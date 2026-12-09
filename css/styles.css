@@ -1,3 +1,4 @@
+
 /* COLORES */
 :root {
     --naranja: #FF7900;
@@ -8,6 +9,8 @@
     --oscuro: #38302D;
     --blanco: #FFFFFF;
 }
+
+/* INDEX */
 
 /* GENERAL */
 * {
@@ -27,7 +30,9 @@ body {
     line-height: 1.7;
 }
 
-h1, h2, h3 {
+h1,
+h2,
+h3 {
     font-family: 'Calistoga', cursive;
     font-weight: 400;
     line-height: 1.2;
@@ -78,7 +83,7 @@ section:nth-of-type(even) {
     flex: 1;
 }
 
-/* ENCABEZADO */
+/* NAVEGACION Y ENCABEZADO */
 header {
     background: var(--blanco);
     padding: 15px 0;
@@ -107,7 +112,7 @@ nav {
 }
 
 nav a {
-    font-size: 14px;
+    font-size: 20px;
     font-weight: 700;
     transition: .3s;
 }
@@ -127,11 +132,11 @@ nav a:hover {
     cursor: pointer;
 }
 
-/* PORTADA */
+/* INICIO */
 #inicio {
-    background: var(--naranja);
+    background-image: url("../assets/img/fondo-cono.png");
     color: var(--blanco);
-    padding: 100px 0;
+    padding: 30px 0;
     overflow: hidden;
 }
 
@@ -145,19 +150,14 @@ nav a:hover {
 }
 
 #inicio h1 span {
-    color: var(--amarillo);
+    color: var(--fucsia);
 }
 
 #inicio p {
-    font-size: 17px;
+    font-size: 20px;
     max-width: 520px;
-}
-
-#inicio img {
-    width: 48%;
-    height: 420px;
-    border-radius: 45% 45% 25px 25px;
-    border: 8px solid var(--blanco);
+    color: var(--oscuro);
+    font-weight: 700;
 }
 
 .botones {
@@ -170,7 +170,7 @@ nav a:hover {
 /* BOTONES */
 .btn {
     display: inline-block;
-    background: var(--fucsia);
+    background: var(--naranja);
     color: var(--blanco);
     padding: 13px 25px;
     border-radius: 30px;
@@ -184,7 +184,7 @@ nav a:hover {
 }
 
 .btn.sec {
-    background: var(--fucsia);
+    background: var(--naranja);
 }
 
 .btn.sec:hover {
@@ -192,7 +192,7 @@ nav a:hover {
     color: var(--oscuro);
 }
 
-/* RAZONES PARA VISITARNOS */
+/* RAZONES */
 .razones {
     text-align: center;
     background: var(--crema);
@@ -234,11 +234,11 @@ nav a:hover {
 
 .razon-card h3 {
     color: var(--naranja);
-    font-size: 21px;
+    font-size: 25px;
     margin-bottom: 15px;
 }
 
-/* SOBRE NOSOTROS */
+/* NOSOTROS */
 .sobre-nosotros {
     background: var(--blanco);
 }
@@ -278,14 +278,35 @@ nav a:hover {
 
 /* PRODUCTOS DESTACADOS */
 #productos_destacados {
-    background-image: url("../assets/img/fondo-cono.png");
+    background-image: url("../assets/img/chispas.png");
     background-size: cover;
     text-align: center;
 }
 
 #productos_destacados h2 {
-    color: var(--fucsia);
+    color: var(--oscuro);
     margin-bottom: 40px;
+}
+
+#productos_destacados p {
+    font-size: 20px;
+    max-width: 520px;
+    background: var(--crema);
+    color: var(--oscuro);
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    font-weight: 400;
+}
+
+#productos_destacados .cols {
+    text-align: left;
+}
+
+#productos_destacados .cols img {
+    width: 100%;
+    height: auto;
+    border-radius: 25px;
 }
 
 .carrusel {
@@ -310,18 +331,16 @@ nav a:hover {
 
 .producto img {
     width: 100%;
-    height: 240px;
-    object-fit: cover;
+    height: auto;
+    object-fit: contain;
+    border: 6px solid var(--blanco);
+    border-radius: 20px;
 }
 
 .producto h3 {
     color: var(--naranja);
-    font-size: 23px;
+    font-size: 25px;
     margin-top: 18px;
-}
-
-#productos_destacados .cols {
-    text-align: left;
 }
 
 .sabores {
@@ -333,25 +352,19 @@ nav a:hover {
 }
 
 .sabores li {
-    background: var(--blanco);
+    background: var(--crema);
     padding: 12px;
     border-radius: 20px;
-
     font-weight: 700;
 }
 
-#productos_destacados .cols img {
-    width: 100%;
-    height: 300px;
-    border-radius: 25px;
-}
-
 .sub {
-    color: var(--fucsia);
-    margin-top: 15px;
+    color: var(--naranja);
+    margin-top: 25px;
+    font-size: 30px;
 }
 
-/* CATÁLOGO */
+/* CATALOGO */
 #catalogo {
     background: var(--fucsia);
     color: var(--blanco);
@@ -381,8 +394,8 @@ nav a:hover {
 }
 
 #servicios img {
-    width: 48%;
-    height: 370px;
+    width: 50%;
+    height: 400px;
     border-radius: 25px;
 }
 
@@ -390,7 +403,7 @@ nav a:hover {
     color: var(--fucsia);
 }
 
-/* UBICACIÓN */
+/* UBICACION */
 #ubicacion {
     background: var(--crema);
 }
@@ -409,12 +422,13 @@ nav a:hover {
     width: 100%;
     height: 280px;
     border-radius: 25px;
+    margin: 15px;
 }
 
 #ubicacion h3,
 #contacto h3 {
     color: var(--turquesa);
-    font-size: 21px;
+    font-size: 25px;
     margin-top: 15px;
 }
 
@@ -427,7 +441,7 @@ nav a:hover {
     color: var(--naranja);
 }
 
-/* PIE DE PÁGINA */
+/* FOOTER */
 footer {
     background: var(--oscuro);
     color: var(--blanco);
@@ -443,8 +457,8 @@ footer .cols > div {
 }
 
 footer img {
-    width: 140px;
-    height: 80px;
+    width: 200px;
+    height: 200px;
     object-fit: contain;
     margin-bottom: 20px;
 }
@@ -452,7 +466,7 @@ footer img {
 footer h3 {
     color: var(--amarillo);
     margin-bottom: 20px;
-    font-size: 21px;
+    font-size: 25px;
 }
 
 footer ul {
@@ -467,7 +481,7 @@ footer a:hover {
     color: var(--turquesa);
 }
 
-/* BOTÓN WHATSAPP */
+/* WHATSAPP */
 .wa {
     position: fixed;
     bottom: 25px;
@@ -477,9 +491,274 @@ footer a:hover {
     background: #20B85A;
 }
 
-/* RESPONSIVE */
+/* CATALOGO */
+
+
+/* =====================================
+   CATALOGO FRUTZY
+===================================== */
+
+/* PORTADA DEL CATALOGO */
+#inicio-menu {
+    background: var(--crema);
+    text-align: center;
+    padding: 65px 0;
+}
+
+#inicio-menu h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    color: var(--naranja);
+    margin-bottom: 15px;
+}
+
+#inicio-menu h1 span {
+    color: var(--fucsia);
+}
+
+#inicio-menu p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+
+
+/* CATEGORIAS */
+.categorias-menu {
+    background: var(--blanco);
+    padding: 25px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.categorias-menu .wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.categorias-menu a {
+    background: var(--crema);
+    color: var(--oscuro);
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.categorias-menu a:hover {
+    background: var(--fucsia);
+    color: var(--blanco);
+    transform: translateY(-3px);
+}
+
+
+/* SECCIONES DEL MENU */
+.seccion-menu {
+    padding: 75px 0;
+    background: var(--blanco);
+}
+
+.seccion-menu:nth-of-type(even) {
+    background: var(--crema);
+}
+
+.seccion-menu h2 {
+    color: var(--fucsia);
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5rem;
+}
+
+/* DESCRIPCION DE CATEGORIAS */
+.descripcion-menu {
+    max-width: 700px;
+    margin: -20px auto 35px;
+    text-align: center;
+    font-size: 16px;
+    color: var(--oscuro);
+}
+
+
+/* CUADRICULA DE PRODUCTOS */
+.productos-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* TARJETAS DE PRODUCTOS */
+.producto-menu {
+    background: var(--blanco);
+    border-radius: 20px;
+    overflow: hidden;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px #0000000c;
+    transition: .3s;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.producto-menu:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px #00000018;
+}
+
+
+/* IMAGENES DE PRODUCTOS */
+.producto-menu img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 15px;
+    margin-bottom: 15px;
+
+}
+
+
+/* NOMBRE DEL PRODUCTO */
+.producto-menu h3 {
+    color: var(--oscuro);
+    font-size: 21px;
+    margin: 8px 0;
+}
+
+
+/* PRECIO */
+.producto-menu strong {
+    display: block;
+    color: var(--naranja);
+    font-size: 21px;
+    font-weight: 700;
+    margin: 5px 0 10px;
+}
+
+
+/* DESCRIPCION DEL PRODUCTO */
+.producto-menu p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 5px;
+    color: #68605c;
+}
+
+
+/* MENU INFANTIL */
+.seccion-menu.infantil {
+    background: var(--fucsia);
+}
+
+.seccion-menu.infantil h2 {
+    color: var(--amarillo);
+}
+
+.infantil .descripcion-menu {
+    color: var(--blanco);
+}
+
+.infantil .producto-menu {
+    background: var(--blanco);
+}
+
+.infantil .producto-menu h3 {
+    color: var(--fucsia);
+}
+
+
+/* =====================================
+   RESPONSIVE CATALOGO
+===================================== */
+
+/* TABLET */
 @media (max-width: 850px) {
 
+    .productos-menu {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .producto-menu img {
+        height: 200px;
+    }
+
+    .categorias-menu .wrap {
+        gap: 10px;
+    }
+
+    .categorias-menu a {
+        font-size: 13px;
+    }
+
+}
+
+
+/* MOVIL */
+@media (max-width: 650px) {
+
+    #inicio-menu {
+        padding: 50px 0;
+    }
+
+    #inicio-menu p {
+        font-size: 15px;
+    }
+
+    .seccion-menu {
+        padding: 55px 0;
+    }
+
+    .seccion-menu h2 {
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    .productos-menu {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .producto-menu {
+        padding: 15px;
+    }
+
+    .producto-menu img {
+        height: 230px;
+    }
+
+    .producto-menu h3 {
+        font-size: 20px;
+    }
+
+    .categorias-menu {
+        padding: 20px 0;
+    }
+
+    .categorias-menu .wrap {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .categorias-menu a {
+        font-size: 12px;
+        padding: 9px 13px;
+    }
+
+    .descripcion-menu {
+        font-size: 14px;
+        margin-top: -10px;
+    }
+
+}
+
+/* DISEÑO RESPONSIVE */
+
+/* TABLET */
+@media (max-width: 850px) {
     section {
         padding: 65px 0;
     }
@@ -505,8 +784,8 @@ footer a:hover {
     }
 }
 
+/* MÓVIL */
 @media (max-width: 650px) {
-
     header .wrap {
         flex-wrap: wrap;
     }
