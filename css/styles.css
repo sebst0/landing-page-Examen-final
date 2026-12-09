@@ -1,4 +1,3 @@
-
 /* COLORES */
 :root {
     --naranja: #FF7900;
@@ -310,10 +309,11 @@ nav a:hover {
 }
 
 .carrusel {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    display: flex;
     gap: 25px;
+    overflow: hidden;
     margin-bottom: 60px;
+    transition: transform .6s ease;
 }
 
 .producto {
@@ -323,6 +323,8 @@ nav a:hover {
     padding-bottom: 20px;
     box-shadow: 0 5px 20px #00000010;
     transition: .3s;
+    flex: 0 0 calc((100% - 50px) / 3);
+    min-width: 0;
 }
 
 .producto:hover {
@@ -361,7 +363,7 @@ nav a:hover {
 .sub {
     color: var(--naranja);
     margin-top: 25px;
-    font-size: 30px;
+    font-size: 20px;
 }
 
 /* CATALOGO */
@@ -493,12 +495,7 @@ footer a:hover {
 
 /* CATALOGO */
 
-
-/* =====================================
-   CATALOGO FRUTZY
-===================================== */
-
-/* PORTADA DEL CATALOGO */
+/* INICIO */
 #inicio-menu {
     background: var(--crema);
     text-align: center;
@@ -650,15 +647,18 @@ footer a:hover {
 
 /* MENU INFANTIL */
 .seccion-menu.infantil {
-    background: var(--fucsia);
+    background-image: url("../assets/img/fondo-cono.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 .seccion-menu.infantil h2 {
-    color: var(--amarillo);
+    color: var(--fucsia);
 }
 
 .infantil .descripcion-menu {
-    color: var(--blanco);
+    color: var(--oscuro);
 }
 
 .infantil .producto-menu {
@@ -669,106 +669,13 @@ footer a:hover {
     color: var(--fucsia);
 }
 
-
-/* =====================================
-   RESPONSIVE CATALOGO
-===================================== */
+/* RESPONSIVE INDEX */
 
 /* TABLET */
 @media (max-width: 850px) {
 
-    .productos-menu {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 20px;
-    }
-
-    .producto-menu img {
-        height: 200px;
-    }
-
-    .categorias-menu .wrap {
-        gap: 10px;
-    }
-
-    .categorias-menu a {
-        font-size: 13px;
-    }
-
-}
-
-
-/* MOVIL */
-@media (max-width: 650px) {
-
-    #inicio-menu {
-        padding: 50px 0;
-    }
-
-    #inicio-menu p {
-        font-size: 15px;
-    }
-
-    .seccion-menu {
-        padding: 55px 0;
-    }
-
-    .seccion-menu h2 {
-        font-size: 2rem;
-        margin-bottom: 30px;
-    }
-
-    .productos-menu {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .producto-menu {
-        padding: 15px;
-    }
-
-    .producto-menu img {
-        height: 230px;
-    }
-
-    .producto-menu h3 {
-        font-size: 20px;
-    }
-
-    .categorias-menu {
-        padding: 20px 0;
-    }
-
-    .categorias-menu .wrap {
-        justify-content: center;
-        gap: 10px;
-    }
-
-    .categorias-menu a {
-        font-size: 12px;
-        padding: 9px 13px;
-    }
-
-    .descripcion-menu {
-        font-size: 14px;
-        margin-top: -10px;
-    }
-
-}
-
-/* DISEÑO RESPONSIVE */
-
-/* TABLET */
-@media (max-width: 850px) {
     section {
-        padding: 65px 0;
-    }
-
-    nav {
-        gap: 15px;
-    }
-
-    nav a {
-        font-size: 12px;
+        padding: 70px 0;
     }
 
     .cols {
@@ -776,18 +683,37 @@ footer a:hover {
     }
 
     .carrusel {
-        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
     }
 
-    .nosotros-contenido {
-        gap: 30px;
+    .producto {
+        flex: 0 0 calc((100% - 20px) / 2);
     }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 16px;
+    }
+
 }
 
-/* MÓVIL */
+/* CELULAR */
 @media (max-width: 650px) {
+
+    section {
+        padding: 55px 0;
+    }
+
     header .wrap {
         flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 110px;
+        height: 55px;
     }
 
     #menu-btn {
@@ -795,81 +721,135 @@ footer a:hover {
     }
 
     nav {
-        width: 100%;
+        display: none;
         flex-direction: column;
-        align-items: flex-start;
+        width: 100%;
+        padding: 20px 0;
         gap: 15px;
-        padding: 20px 0 10px;
+    }
+
+    nav.active {
+        display: flex;
     }
 
     nav a {
-        font-size: 14px;
+        font-size: 17px;
     }
 
-    #inicio {
-        padding: 65px 0;
-    }
-
-    #inicio .cols,
-    .cols,
-    .nosotros-contenido {
+    .cols {
         flex-direction: column;
-    }
-
-    #inicio h1 {
-        font-size: 2.8rem;
-    }
-
-    #inicio img,
-    #servicios img {
-        width: 100%;
-        height: 300px;
-    }
-
-    .razones .wrap {
-        grid-template-columns: 1fr;
-    }
-
-    .razones .wrap > div:first-child {
-        grid-column: auto;
-    }
-
-    .nosotros-contenido img {
-        height: 280px;
+        text-align: center;
     }
 
     .carrusel {
-        grid-template-columns: 1fr;
+        gap: 20px;
     }
 
-    .producto img {
-        height: 250px;
+    .producto {
+        flex: 0 0 100%;
     }
 
-    #productos_destacados .cols img {
-        height: 250px;
+    .wrap {
+        width: 90%;
     }
 
-    .sabores {
+}
+
+@media (max-width: 400px) {
+
+    section {
+        padding: 45px 0;
+    }
+
+    .logo {
+        width: 95px;
+    }
+
+    .wrap {
+        width: 95%;
+    }
+
+}
+
+/* RESPONSIVE CATALOGO */
+
+/* TABLET */
+@media (max-width: 850px) {
+
+    .productos-menu {
         grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
     }
 
-    #ubicacion img,
-    #contacto img {
-        height: 230px;
+    nav {
+        gap: 15px;
     }
 
-    footer .cols {
-        align-items: flex-start;
+    nav a {
+        font-size: 16px;
     }
 
-    .botones {
+}
+
+/* CELULAR */
+@media (max-width: 650px) {
+
+    header .wrap {
+        flex-wrap: wrap;
+    }
+
+    .logo {
+        width: 110px;
+        height: 55px;
+    }
+
+    #menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
         flex-direction: column;
-        align-items: flex-start;
+        width: 100%;
+        padding: 20px 0;
+        gap: 15px;
     }
 
-    .wa {
-        bottom: 15px;
-        right: 15px;
+    nav.active {
+        display: flex;
     }
+
+    nav a {
+        font-size: 17px;
+    }
+
+    .productos-menu {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .seccion-menu {
+        padding: 50px 0;
+    }
+
+    .wrap {
+        width: 90%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .logo {
+        width: 95px;
+    }
+
+    .productos-menu {
+        gap: 15px;
+    }
+
+    .wrap {
+        width: 95%;
+    }
+
 }
