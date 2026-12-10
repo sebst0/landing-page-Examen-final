@@ -51,7 +51,7 @@ Para visualizar el proyecto de manera local se deben seguir estos pasos:
 2. Abrir la carpeta del proyecto en Visual Studio Code.
 3. Verificar que se encuentren los archivos HTML, CSS, JavaScript y las carpetas de recursos.
 4. Abrir el archivo `index.html` en un navegador web.
-5. Navegar por las diferentes secciones y probar las funcionalidades disponibles.
+5. Navegar por las diferentes secciones y probar las funcionalidades disponibles..
 
 
 # Sitio publicado
